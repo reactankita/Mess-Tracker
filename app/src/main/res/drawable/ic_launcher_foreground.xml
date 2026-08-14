@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Plate circle -->
+    <path
+        android:fillColor="#E8F5E9"
+        android:pathData="M54,27 C39.1,27 27,39.1 27,54 C27,68.9 39.1,81 54,81 C68.9,81 81,68.9 81,54 C81,39.1 68.9,27 54,27 Z M54,75 C42.4,75 33,65.6 33,54 C33,42.4 42.4,33 54,33 C65.6,33 75,42.4 75,54 C75,65.6 65.6,75 54,75 Z" />
+    <!-- Fork on left -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M21,39 h2 v12 h2 v-12 h2 v12 c0,2.2 -1.8,4 -4,4 h-2 v18 h-2 v-18 h-2 c-2.2,0 -4,-1.8 -4,-4 v-12 h2 v12 h2 Z" />
+    <!-- Spoon on right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M87,39 c0,5.5 -3.5,10 -8,10 c-4.5,0 -8,-4.5 -8,-10 c0,-5.5 3.5,-10 8,-10 c4.5,0 8,4.5 8,10 Z M81,51 v22 h-4 v-22 Z" />
+    <!-- Bowl in center -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M54,43 c-6.1,0 -11,4.9 -11,11 c0,6.1 4.9,11 11,11 c6.1,0 11,-4.9 11,-11 c0,-6.1 -4.9,-11 -11,-11 Z" />
+</vector>

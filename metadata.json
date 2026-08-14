@@ -1,0 +1,6 @@
+{
+  "name": "Mess Tracker",
+  "description": "Personal college mess and diet tracker",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
